@@ -8,8 +8,7 @@
 <p>Judul <input name="judul" value="{{ old('judul',$buku->judul) }}"></p>
 <p>Kategori <select name="kategori_id">
 @foreach ($kategoris as $kategori)
-<option value="{{ $kategori->id }}" @selected(old('kategori_id',$buku->kategori_id)==$kategori->id)>{{ $kategori->nama
-}}</option>
+<option value="{{ $kategori->id }}" @selected(old('kategori_id',$buku->kategori_id)==$kategori->id)>{{ $kategori->nama }}</option>
 @endforeach
 </select></p>
 @foreach ($errors->all() as $pesan) <p>{{ $pesan }}</p> @endforeach
